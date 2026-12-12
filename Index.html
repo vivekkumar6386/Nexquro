@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexquro - Online Tools</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 22px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #dbeafe;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 15px 20px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #172554;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #666;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.tool-card {
+    background: white;
+    padding: 25px 12px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    text-decoration: none;
+    color: #222;
+    transition: 0.2s;
+}
+
+.tool-card:active {
+    transform: scale(0.97);
+}
+
+.tool-card .emoji {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.tool-card h3 {
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.tool-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.open {
+    display: inline-block;
+    margin-top: 17px;
+    background: #2563eb;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width: 350px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NEXQURO</h1>
+    <p>Smart Tools For Everyone</p>
+</header>
+
+<section class="hero">
+    <h2>All-in-One Online Tools</h2>
+    <p>Choose your tool and get started!</p>
+</section>
+
+<div class="container">
+
+    <a href="resume.html" class="tool-card">
+        <div class="emoji">📄</div>
+        <h3>Resume Maker</h3>
+        <p>Create a professional resume easily.</p>
+        <span class="open">Open Tool →</span>
+    </a>
+
+    <a href="image.html" class="tool-card">
+        <div class="emoji">🖼️</div>
+        <h3>Image Resizer</h3>
+        <p>Resize and download your images.</p>
+        <span class="open">Open Tool →</span>
+    </a>
+
+    <a href="age.html" class="tool-card">
+        <div class="emoji">🎂</div>
+        <h3>Age Calculator</h3>
+        <p>Calculate your exact age.</p>
+        <span class="open">Open Tool →</span>
+    </a>
+
+    <a href="qr.html" class="tool-card">
+        <div class="emoji">🔳</div>
+        <h3>QR Generator</h3>
+        <p>Create your own QR Code.</p>
+        <span class="open">Open Tool →</span>
+    </a>
+
+</div>
+
+<footer>
+    © 2026 Nexquro. All Rights Reserved.
+</footer>
+
+</body>
+</html>
