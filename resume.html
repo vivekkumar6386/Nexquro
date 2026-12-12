@@ -1,0 +1,147 @@
+                  <!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nexquro - Professional Resume Maker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="header">
+    <h1>📄 Professional Resume Maker</h1>
+    <p>Create Your Professional Resume For Free</p>
+    <p class="brand">NEXQURO - ONLINE TOOLS</p>
+</header>
+
+<main class="container">
+
+    <!-- PERSONAL INFORMATION -->
+    <section class="form-card">
+
+        <h2>👤 Personal Information</h2>
+
+        <input type="text" id="fullName" placeholder="Full Name">
+
+        <div class="grid">
+            <input type="tel" id="mobile" placeholder="Mobile Number">
+            <input type="email" id="email" placeholder="Email Address">
+        </div>
+
+        <input type="text" id="address" placeholder="Full Address">
+
+        <div class="grid">
+            <input type="text" id="city" placeholder="City">
+            <input type="text" id="linkedin" placeholder="LinkedIn Profile (Optional)">
+        </div>
+
+    </section>
+
+    <!-- CAREER OBJECTIVE -->
+    <section class="form-card">
+
+        <h2>🎯 Career Objective</h2>
+
+        <textarea id="objective">To obtain a challenging position in a reputed organization where I can utilize my knowledge, skills and abilities to contribute to organizational growth while enhancing my professional development.</textarea>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="form-card">
+
+        <h2>🎓 Educational Qualification</h2>
+
+        <div id="educationContainer"></div>
+
+        <button type="button" class="btn secondary" onclick="addEducation()">
+            + Add More Qualification
+        </button>
+
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section class="form-card">
+
+        <h2>💼 Work Experience</h2>
+
+        <p>Do you have work experience?</p>
+
+        <div class="choice">
+
+            <label>
+                <input type="radio" name="workStatus" value="yes" onchange="toggleExperience()">
+                Yes
+            </label>
+
+            <label>
+                <input type="radio" name="workStatus" value="no" checked onchange="toggleExperience()">
+                No
+            </label>
+
+        </div>
+
+        <div id="experienceFields" class="hidden">
+
+            <input type="text" id="company" placeholder="Company Name">
+
+            <input type="text" id="duration" placeholder="Work Duration (e.g. 1 Year)">
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="form-card">
+
+        <h2>💡 Skills</h2>
+
+        <textarea id="skills" placeholder="Enter skills separated by commas. Example: MS Word, MS Excel, HTML, CSS"></textarea>
+
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="form-card">
+
+        <h2>🌐 Languages</h2>
+
+        <input type="text" id="languages" placeholder="Example: Hindi, English">
+
+    </section>
+
+    <!-- GENERATE -->
+    <div class="generate-area">
+
+        <button class="btn primary" onclick="generateResume()">
+            ✦ Generate My Resume
+        </button>
+
+    </div>
+<!-- PREVIEW -->
+    <div id="resumePreview"></div>
+
+    <div id="resumeActions" class="resume-actions">
+
+        <button class="btn primary" onclick="downloadResume()">
+            ⬇ Download / Save PDF
+        </button>
+
+        <button class="btn secondary" onclick="editResume()">
+            ✏ Edit Resume
+        </button>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    © 2026 Nexquro - Online Tools
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+
+        
